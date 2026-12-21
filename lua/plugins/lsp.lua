@@ -128,10 +128,14 @@ return {
 					"stylua",
 					"vale",
 					"biome",
+					"nixfmt",
 				},
 			})
 
 			require("mason-lspconfig").setup({})
+
+			-- language servers not managed by mason need to be enabled separately
+			vim.lsp.enable("nixd")
 		end,
 	},
 }

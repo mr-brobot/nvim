@@ -29,6 +29,7 @@ return {
 			javascriptreact = { "biome" },
 			typescript = { "biome" },
 			typescriptreact = { "biome" },
+			nix = { "nixfmt" },
 		},
 		default_format_opts = {
 			lsp_format = "fallback",
