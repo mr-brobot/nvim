@@ -1,5 +1,4 @@
 return {
-	-- llama.cpp server is managed separately: (see docker-compose.yaml).
 	"ggml-org/llama.vim",
 	event = "InsertEnter",
 	keys = {

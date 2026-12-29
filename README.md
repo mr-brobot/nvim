@@ -7,7 +7,7 @@ LSPs and formatters by [mason.nvim](https://github.com/mason-org/mason.nvim).
 
 ### System
 
-- [Neovim](https://neovim.io/) 0.12+
+- [Neovim](https://neovim.io/) 0.13+
 - [`ripgrep`](https://github.com/BurntSushi/ripgrep)
 - [`fd`](https://github.com/sharkdp/fd)
 - `unzip`
